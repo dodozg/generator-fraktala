@@ -1,0 +1,14 @@
+# Privremene testne skripte (Node provjere perturbacije, temp serveri)
+*.tmp
+check*.js
+srv*.js
+pert-test*.js
+
+# Node
+node_modules/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
